@@ -1,0 +1,8 @@
+:HL["/nadezhnye-okna-preview/_next/static/chunks/1zju1m3jxkvbs.css","style"]
+:HL["/nadezhnye-okna-preview/_next/static/media/01d917b2efda642a-s.p.0y1w0k24nk0rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nadezhnye-okna-preview/_next/static/media/494cb1097dcf3c0c-s.p.01hh-51_pfq12.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nadezhnye-okna-preview/_next/static/media/bee234b53fd89b52-s.p.05uz1l1tir_-_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/nadezhnye-okna-preview/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"kak-vybrat-okna","h":64,"c":"$Q2"}]]
+0:{"b":"Z8Yn9udJbW0iE0LqHk0JP","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/nadezhnye-okna-preview/_next/static/chunks/37my0rjka7z7k.js"
+4:"/nadezhnye-okna-preview/_next/static/chunks/36lles3vvw23b.js"
+5:"/nadezhnye-okna-preview/_next/static/chunks/1twb_o4a2nyan.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[53536,["$3","$4","$5"],"default"]
+c:I[98290,["$3","$4","$5"],"BackLink"]
+d:I[22016,["$3","$4","$5"],""]
+e:I[97367,["$3","$4","$5"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"flex flex-1 items-center","children":["$","div",null,{"className":"mx-auto flex w-full max-w-content flex-col gap-4 px-4 py-24","children":[["$","$Lc",null,{}],["$","h1",null,{"className":"text-h1 font-bold md:text-h1-lg","children":"Такой страницы нет"}],["$","p",null,{"className":"text-lg text-muted-foreground","children":"Возможно, ссылка устарела. Всё о наших окнах — на главной."}],["$","$Ld",null,{"href":"/","children":"На главную","data-slot":"button","data-variant":"default","data-size":"default","className":"group/button inline-flex shrink-0 items-center justify-center rounded-full border border-transparent bg-clip-padding text-base font-bold whitespace-nowrap transition-all outline-none select-none focus-visible:border-ring focus-visible:ring-3 focus-visible:ring-ring/50 active:not-aria-[haspopup]:translate-y-px disabled:pointer-events-none disabled:opacity-50 aria-invalid:border-destructive aria-invalid:ring-3 aria-invalid:ring-destructive/20 dark:aria-invalid:border-destructive/50 dark:aria-invalid:ring-destructive/40 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 bg-foreground text-background hover:bg-foreground/85 h-12 gap-2 px-6 has-data-[icon=inline-end]:pr-5 has-data-[icon=inline-start]:pl-5 self-start","ref":null}]]}]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$a"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Такой страницы нет — «Надёжные окна»"}],["$","meta","1",{"name":"description","content":"Производство и монтаж окон ПВХ, алюминиевых конструкций и балконов в Москве и Московской области, выезд в другие регионы."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"Надёжные окна — окна и балконы в Москве и МО"}],["$","meta","4",{"property":"og:description","content":"Производство и монтаж окон ПВХ, алюминиевых конструкций и балконов в Москве и Московской области, выезд в другие регионы."}],["$","meta","5",{"property":"og:site_name","content":"Надёжные окна"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:image","content":"https://murarom2002-alt.github.io/nadezhnye-okna-preview/images/og-cover.jpg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Светлый зимний сад с окнами в пол"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Надёжные окна — окна и балконы в Москве и МО"}],["$","meta","14",{"name":"twitter:description","content":"Производство и монтаж окон ПВХ, алюминиевых конструкций и балконов в Москве и Московской области, выезд в другие регионы."}],["$","meta","15",{"name":"twitter:image","content":"https://murarom2002-alt.github.io/nadezhnye-okna-preview/images/og-cover.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"Светлый зимний сад с окнами в пол"}],["$","meta","17",{"name":"twitter:image:width","content":"1200"}],["$","meta","18",{"name":"twitter:image:height","content":"630"}],["$","link","19",{"rel":"icon","href":"/nadezhnye-okna-preview/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","20",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$a"}},"a":"$@18","u":"$@19","b":"Z8Yn9udJbW0iE0LqHk0JP"}
+10:null
+19:true
+a:300
+a:C
+18:0
+8:"$undefined"
+17:"$undefined"
+11:"$undefined"
