@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,76649,t=>{"use strict";var e=t.i(43476),i=t.i(68590),s=t.i(63656),c=t.i(89042);t.s(["ServiceConsultButton",0,function({page:t}){return(0,e.jsxs)(s.LeadButton,{source:"service",detail:t.serviceId,variant:"cta",size:"lg",children:[(0,e.jsx)(i.f,{}),c.m.consult]})}])}]);

@@ -1,0 +1,4 @@
+:HL["/nadezhnye-okna-preview/_next/static/chunks/02idrnmp05_dk.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"F2C_AuvMRviAN95TEPe-h","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
