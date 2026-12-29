@@ -1,4 +1,4 @@
-:HL["/nadezhnye-okna-preview/_next/static/chunks/3ij_u7klodqym.css","style"]
+:HL["/nadezhnye-okna-preview/_next/static/chunks/2mkecvpej9s84.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"z3NCaa2ET0QS29_NjZqqK","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"8w22CU9aCV8uJu7lg6ja8","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
